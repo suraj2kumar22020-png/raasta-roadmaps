@@ -23,7 +23,7 @@ All data lives in `roadmaps-index.json`. When you edit it:
 - `type` must be one of `choice`, `course`, `exam`, `step`, `career`.
 - Follow the existing id conventions: `career.<slug>` for career endpoints, `path.<slug>` for entry routes, `<slug>.stepN` for ordered steps. Slugs are lowercase English with no spaces.
 - Steps in a chain are numbered without gaps: `step1`, `step2`, `step3`, and so on.
-- Every node needs a genuine Hindi name in `name_hi` — a copy of the English name does not count. Standard abbreviations (for example CA, ITI, GST) may stay as they are.
+- Every node needs a genuine Hindi name in `name_hi`, written in the **Devanagari script** — a copy of the English name does not count, and neither does Hindi written in Latin (Roman) letters. Standard abbreviations (for example CA, ITI, GST) may stay as they are.
 - Update `node_count` at the top of the file whenever you add or remove nodes.
 - Keep names short and student-friendly — the way a Class 10 student would search for them.
 
@@ -39,5 +39,9 @@ All data lives in `roadmaps-index.json`. When you edit it:
 - Wrong roadmap data — use the **Roadmap data bug report** issue template.
 - A career field that is missing — use the **New roadmap request** template.
 - Please search existing issues first, so the same problem is not reported twice.
+
+## Credit
+
+Every contributor is credited on the repository's [Contributors](https://github.com/suraj2kumar22020-png/raasta-roadmaps/graphs/contributors) page, and merged pull requests stay permanently linked to your GitHub profile. If you are a student or teacher who fixed data for your own field, that contribution is genuinely yours — thank you.
 
 By contributing, you agree that your contributions are licensed under the repository's MIT License.
