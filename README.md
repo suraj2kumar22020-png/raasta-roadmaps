@@ -7,7 +7,7 @@ This repository publishes the roadmap data behind the Raasta app as open data, s
 ## What's inside
 
 - `roadmaps-index.json` — the full roadmap graph index: 1,614 nodes covering 251 career roadmaps across Medical, Engineering, ITI, Law, Design, Media, Defence, Government, Commerce, Science, Arts, Agriculture, Education, Sports and more.
-- Full step-by-step detail (durations, eligibility, exams) lives in the Raasta app and is being added here in parts.
+- Step-by-step detail pages live in [`docs/roadmaps/`](docs/roadmaps/) — starting with [Chartered Accountant (CA)](docs/roadmaps/ca.md); more fields are being added in parts. Full detail (durations, eligibility, exams) also lives in the Raasta app.
 
 ## Data format
 
