@@ -37,6 +37,6 @@ And further ahead: up to CFO (Chief Financial Officer), your own firm, or a door
 
 ## About this page
 
-- Data from [`roadmaps-index.json`](../roadmaps-index.json) (data version 3, 1,614 nodes) — node ids `career.ca`, `path.ca`, `ca.step1`–`ca.step6`.
+- Data from [`roadmaps-index.json`](../../roadmaps-index.json) (data version 3, 1,614 nodes) — node ids `career.ca`, `path.ca`, `ca.step1`–`ca.step6`.
 - Verified 2026-11-26 (seed research). Sources recorded in the dataset: ICAI New Scheme — Aglasem; GyaniPandit; Amrita.
-- The full roadmap data for all 250+ fields lives in [`roadmaps-index.json`](../roadmaps-index.json); more detail pages are being added in `docs/roadmaps/`.
+- The full roadmap data for all 250+ fields lives in [`roadmaps-index.json`](../../roadmaps-index.json); more detail pages are being added in `docs/roadmaps/`.
