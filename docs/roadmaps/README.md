@@ -5,5 +5,6 @@ Step-by-step detail for individual career fields, drawn from `roadmaps-index.jso
 | Field | Page |
 | --- | --- |
 | Chartered Accountant (CA) | [ca.md](ca.md) |
+| MBBS (Doctor) | [mbbs.md](mbbs.md) |
 
 More fields are being added one by one. To request a field, open an issue with the **New roadmap request** template.
