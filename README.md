@@ -16,12 +16,12 @@ This repository publishes the roadmap data behind the Raasta app as open data, s
 | Key | Type | Meaning |
 | --- | --- | --- |
 | `project` | string | Dataset name |
-| `data_version` | number | Data version (currently 3) |
+| `data_version` | number | Data version (currently 4) |
 | `node_count` | number | Total number of nodes (currently 1,614) |
 | `source` | string | Where the data comes from |
 | `nodes` | array | All roadmap nodes |
 
-Each node has exactly four fields:
+Each node has these fields:
 
 | Field | Meaning |
 | --- | --- |
@@ -29,8 +29,33 @@ Each node has exactly four fields:
 | `type` | One of `choice`, `course`, `exam`, `step`, `career` |
 | `name_en` | English name |
 | `name_hi` | Hindi name |
+| `category` | The career field of the roadmap, one of the values below. Every node of a roadmap has it: the career, its route and its steps. The stream and subject choices (`root`, `after10`, `a10.*`, `a12.*` and the like) belong to many roadmaps and do not have it |
 
 Node counts by type: 251 `career`, 508 `course`, 202 `exam`, 633 `step` and 20 `choice`.
+
+### Categories
+
+Every career has exactly one category, and its route and steps have the same one.
+
+| `category` | Careers | What it holds |
+| --- | --- | --- |
+| `Medical` | 35 | Doctors, nursing, pharmacy, therapy, medical technology, public health, veterinary |
+| `Engineering` | 31 | B.Tech branches, software engineering, polytechnic diploma |
+| `ITI` | 26 | ITI trades |
+| `Law` | 4 | Law degrees and the judiciary |
+| `Design` | 11 | Design degrees, architecture, game design |
+| `Media` | 6 | Journalism, film, advertising, photography, content, animation |
+| `Defence` | 8 | Armed forces, Coast Guard, CAPF, defence studies and civilian jobs |
+| `Government` | 20 | UPSC, state PCS, SSC, bank exams, railway, police and other public jobs |
+| `Commerce` | 23 | Accounting, finance, insurance, management, marketing, business |
+| `Science` | 24 | Science and computer science degrees, BCA, research |
+| `Arts` | 23 | Humanities, social sciences, languages, fine and performing arts |
+| `Agriculture` | 11 | Agriculture, forestry, fisheries, dairy, livestock farming |
+| `Education` | 7 | Teaching and school counselling |
+| `Sports` | 6 | Sports, coaching, fitness, yoga |
+| `Hospitality & Tourism` | 5 | Hotels, cooking, travel, events |
+| `Aviation & Shipping` | 5 | Pilots, cabin crew, airports, aircraft maintenance, Merchant Navy |
+| `Skill Courses` | 6 | Short job courses outside the ITI trades |
 
 ### Id conventions
 
@@ -49,6 +74,11 @@ data = json.load(open("roadmaps-index.json"))
 print(data["node_count"], "nodes")
 careers = [n for n in data["nodes"] if n["type"] == "career"]
 print(len(careers), "career roadmaps")
+
+by_category = {}
+for n in careers:
+    by_category.setdefault(n["category"], []).append(n["name_en"])
+print(by_category["Medical"])
 ```
 
 ## Contributing
