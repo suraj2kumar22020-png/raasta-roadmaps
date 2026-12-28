@@ -19,7 +19,8 @@ Thank you for helping improve career guidance data for students. This repository
 All data lives in `roadmaps-index.json`. When you edit it:
 
 - Keep the JSON valid — run it through a JSON validator before submitting.
-- Every node needs all four fields: `id`, `type`, `name_en`, `name_hi`.
+- Every node needs the four fields `id`, `type`, `name_en`, `name_hi`.
+- Every node of a roadmap (`career.<slug>`, `path.<slug>` and `<slug>.stepN`) also needs `category`, the same value in the whole roadmap. Use one of the values listed in the [README](README.md#categories).
 - `type` must be one of `choice`, `course`, `exam`, `step`, `career`.
 - Follow the existing id conventions: `career.<slug>` for career endpoints, `path.<slug>` for entry routes, `<slug>.stepN` for ordered steps. Slugs are lowercase English with no spaces.
 - Steps in a chain are numbered without gaps: `step1`, `step2`, `step3`, and so on.
